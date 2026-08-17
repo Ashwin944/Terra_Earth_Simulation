@@ -1,0 +1,8 @@
+{
+  "name": "TERRA",
+  "description": "AI-assisted long-term scenario simulation and educational modeling platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
